@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tiga Putra Tour & Travel</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Poppins',sans-serif;background:#f4f8fb;color:#333;}
+.hero{background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+background-size:cover;background-position:center;color:#fff;text-align:center;padding:120px 20px;}
+.hero h1{font-size:48px;margin-bottom:15px;}
+.hero p{font-size:20px;margin-bottom:25px;}
+.btn{display:inline-block;padding:14px 30px;background:#0d6efd;color:#fff;border-radius:30px;text-decoration:none;font-weight:600;}
+.section{padding:80px 20px;max-width:1200px;margin:auto;}
+.section h2{text-align:center;margin-bottom:40px;font-size:32px;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+.card{background:#fff;padding:25px;border-radius:20px;box-shadow:0 15px 40px rgba(0,0,0,.08);}
+.gallery img{width:100%;border-radius:20px;}
+.price-table{width:100%;border-collapse:collapse;background:#fff;border-radius:20px;overflow:hidden;}
+.price-table th,.price-table td{padding:15px;border-bottom:1px solid #eee;text-align:center;}
+.price-table th{background:#0d6efd;color:#fff;}
+.booking-form input,.booking-form select{width:100%;padding:12px;margin-bottom:15px;border-radius:10px;border:1px solid #ddd;}
+footer{background:#111;color:#fff;text-align:center;padding:30px;}
+.whatsapp-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:15px 18px;border-radius:50px;font-weight:bold;text-decoration:none;}
+</style>
+</head>
+<body>
+
+<header class="hero">
+<h1>Tiga Putra Tour & Travel</h1>
+<p>Melayani Segala Jenis Transportasi</p>
+<a href="#booking" class="btn">Booking Sekarang</a>
+</header>
+
+<section class="section">
+<h2>Layanan Kami</h2>
+<div class="grid">
+<div class="card"><h3>Travel Antar Kota</h3><p>Cilacap - Jakarta, Bandung, Bekasi, Karawang, Cikarang</p></div>
+<div class="card"><h3>Carter & Drop Bandara</h3><p>Soekarno-Hatta, Wisata, Ziarah, Acara</p></div>
+<div class="card"><h3>Harian & Wisuda</h3><p>Layanan dalam kota & luar kota profesional</p></div>
+</div>
+</section>
+
+<section class="section gallery">
+<h2>Galeri Armada</h2>
+<div class="grid">
+<img src="https://via.placeholder.com/500x350">
+<img src="https://via.placeholder.com/500x350">
+<img src="https://via.placeholder.com/500x350">
+</div>
+</section>
+
+<section class="section">
+<h2>Harga Tiket</h2>
+<table class="price-table">
+<tr><th>Rute</th><th>Harga</th></tr>
+<tr><td>Cilacap - Jakarta</td><td>Rp 250.000</td></tr>
+<tr><td>Cilacap - Bandung</td><td>Rp 200.000</td></tr>
+<tr><td>Cilacap - Bekasi</td><td>Rp 230.000</td></tr>
+</table>
+</section>
+
+<section class="section" id="booking">
+<h2>Booking Online</h2>
+<div class="card booking-form">
+<form onsubmit="sendToWA(); return false;">
+<input type="text" id="nama" placeholder="Nama Lengkap" required>
+<input type="text" id="wa" placeholder="Nomor WhatsApp" required>
+<select id="rute" required>
+<option value="">Pilih Rute</option>
+<option>Cilacap - Jakarta</option>
+<option>Cilacap - Bandung</option>
+<option>Cilacap - Bekasi</option>
+</select>
+<input type="date" id="tanggal" required>
+<button type="submit" class="btn">Kirim Booking</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>Hubungi: 0812 2720 1128 | 0882 0076 93197</p>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/6281227201128" target="_blank">Chat WhatsApp</a>
+
+<script>
+function sendToWA(){
+var nama=document.getElementById("nama").value;
+var wa=document.getElementById("wa").value;
+var rute=document.getElementById("rute").value;
+var tanggal=document.getElementById("tanggal").value;
+var message=`Halo Tiga Putra Travel,%0ASaya ingin booking:%0A%0ANama: ${nama}%0AWhatsApp: ${wa}%0ARute: ${rute}%0ATanggal: ${tanggal}`;
+window.open("https://wa.me/6281227201128?text="+message,"_blank");
+}
+</script>
+
+</body>
+</html>
